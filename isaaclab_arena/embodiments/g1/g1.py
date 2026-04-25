@@ -334,7 +334,7 @@ class G1CameraCfg:
             update_period=0.0,
             height=480,
             width=640,
-            data_types=["rgb"],
+            data_types=["rgb", "distance_to_image_plane"],
             spawn=sim_utils.PinholeCameraCfg(
                 focal_length=0.169,  # 1.69 mm; FOV preserved via apertures
                 horizontal_aperture=0.693,  # preserves ~128° horiz FOV
